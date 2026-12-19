@@ -12,7 +12,7 @@ I made this project to recreate the A380’s shape as a CAD model that can be ex
 - **A380-800.f3d:** An earlier Fusion project file included in the repository.
 - **Dxf Files/:** Two-dimensional geometry exported from the design.
 
-## Open and Use
+## Setup
 
 1. Open the **Releases** page and download the `.f3d` file.
 2. Open **Autodesk Fusion** and sign in.
