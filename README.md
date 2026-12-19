@@ -17,11 +17,7 @@ I made this project to recreate the A380’s shape as a CAD model that can be ex
 1. Open the **Releases** page and download the `.f3d` file.
 2. Open **Autodesk Fusion** and sign in.
 3. Select **File → Open → Open from my computer**, then choose the downloaded file.
-4. Inspect the components and confirm the dimensions and scale before making changes.
-5. Edit the model in Fusion, or use **File → Export** to export the required bodies in a format such as STL, STEP, or 3MF.
-6. To use the DXF files, import them into Fusion or compatible CAD/CAM software and check their units before cutting or manufacturing.
 
-For 3D printing, export the required bodies, import them into your slicer, and choose suitable orientation, supports, and print settings. Check clearances and fit before producing the complete model.
 
 ## AI Use
 
