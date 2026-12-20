@@ -1,4 +1,4 @@
-# A380-800 (repo is named a330-800)
+# A380-800 (repo is named a330-800 by accident)
 
 ![A380-800 CAD model](A380-800.webp)
 
